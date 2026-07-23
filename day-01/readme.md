@@ -4,3 +4,7 @@ Teknologi yang digunakan : html css
 Struktur Folder: day-01 , img , about.html, journal-day1.md , readme.md
 Cara menjalankan project : klik index.html
 Author : steve ardiyanto
+
+
+
+HARI INI COMPLETE
