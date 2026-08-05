@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Saya - Hanisa Nur Rohma</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Roboto, sans-serif;
+            background-color: #fce4ec;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 680px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.15);
+            border: 2px solid #f8bbd0;
+            padding: 30px;
+        }
+
+        /* HEADER SEMANTIC */
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #ec407a, #d81b60);
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 14px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        /* NAV SEMANTIC */
+        nav {
+            background-color: #f8bbd0;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #880e4f;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 5px 12px;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            background-color: #ec407a;
+            color: #ffffff;
+        }
+
+        /* MAIN SEMANTIC */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* SECTION SEMANTIC */
+        section {
+            background: #fff5f8;
+            border-radius: 12px;
+            padding: 16px 20px;
+            border-left: 4px solid #ec407a;
+        }
+
+        section h2 {
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            color: #d81b60;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        section p {
+            font-size: 0.98rem;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* CARD UNTUK TARGET */
+        .target-box {
+            background-color: #ffffff;
+            border: 1px solid #f8bbd0;
+            border-radius: 10px;
+            padding: 12px 16px;
+            margin-top: 10px;
+        }
+
+        .target-box h3 {
+            font-size: 0.9rem;
+            color: #ad1457;
+            margin-bottom: 4px;
+        }
+
+        /* FOOTER SEMANTIC */
+        footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #880e4f;
+            background-color: #f8bbd0;
+            padding: 12px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- HEADER -->
+        <header>
+            <h1>Tentang Saya</h1>
+            <p>Mengenal Hanisa Nur Rohma Lebih Dekat</p>
+        </header>
+
+        <!-- NAVIGASI (Saling terhubung dengan index.html) -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda (Profil)</a></li>
+                <li><a href="about.html" class="active">Tentang Saya</a></li>
+            </ul>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- SECTION 1: CERITA SINGKAT -->
+            <section id="cerita">
+                <h2>Cerita Singkat</h2>
+                <p>
+                    Halo! Saya <strong>Hanisa Nur Rohma</strong>, seorang siswi berusia 17 tahun dari SMK PSKD.
+                    Di balik hobi saya yang suka <i>shopping</i>, <i>check out</i> keranjang Shopee, dan bersantai, saya memiliki ketertarikan dan semangat yang tinggi dalam dunia teknologi, khususnya pengembangan web modern.
+                </p>
+            </section>
+
+            <!-- SECTION 2: ALASAN MENJADI FULL STACK DEVELOPER -->
+            <section id="alasan">
+                <h2>Alasan Ingin Menjadi Full Stack Developer</h2>
+                <p>
+                    Saya ingin menjadi <strong>Full Stack Developer</strong> karena saya ingin memiliki kemampuan yang lengkap dalam membangun aplikasi web dari awal hingga selesai—mulai dari merancang tampilan antarmuka (Frontend) yang menarik dan interaktif, hingga mengelola logika serta sistem database (Backend) yang handal.
+                </p>
+            </section>
+
+            <!-- SECTION 3: TARGET KARIR -->
+            <section id="target">
+                <h2>Target & Impian Karier</h2>
+
+                <div class="target-box">
+                    <h3>🎯 Target Dalam 4 Bulan</h3>
+                    <p>
+                        Saya ingin menguasai berbagai teknologi (<i>tech stack</i>) yang berguna untuk mengasah dan meningkatkan skill saya. Dengan skill yang teruji, saya siap untuk mulai melamar ke berbagai perusahaan.
+                    </p>
+                </div>
+
+                <div class="target-box">
+                    <h3>🚀 Target Dalam 5 Tahun</h3>
+                    <p>
+                        Saya sudah berada dalam status sebagai <strong>karyawan tetap</strong> di sebuah perusahaan <i>startup</i>, berkontribusi aktif dalam tim teknologi, serta memiliki jenjang karier yang stabil.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2026 Hanisa Nur Rohma. All Rights Reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

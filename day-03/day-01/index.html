@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Profil Hanisa Nur Rohma</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Roboto, sans-serif;
+            background-color: #fce4ec;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 680px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.15);
+            border: 2px solid #f8bbd0;
+            padding: 30px;
+        }
+
+        /* HEADER SEMANTIC */
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #ec407a, #d81b60);
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 14px;
+            margin-bottom: 15px;
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 4px;
+        }
+
+        /* NAV SEMANTIC */
+        nav {
+            background-color: #f8bbd0;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #880e4f;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+        nav ul li a:hover {
+            background-color: #ec407a;
+            color: #ffffff;
+        }
+
+        /* MAIN SEMANTIC */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        @media (min-width: 550px) {
+            main {
+                flex-direction: row;
+                align-items: flex-start;
+            }
+        }
+
+        /* FIGURE / FOTO */
+        figure {
+            text-align: center;
+            flex: 0 0 160px;
+            margin: 0 auto;
+        }
+
+        figure img {
+            width: 160px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 16px;
+                border: 4px solid #ec407a;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            }
+
+            figcaption {
+                display: inline-block;
+                background-color: #f8bbd0;
+            color: #880e4f;
+            padding: 5px 12px;  
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .content-area {
+            flex: 1;
+            width: 100%;
+        }
+
+        /* SECTION SEMANTIC */
+        section {
+            background: #fff5f8;
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            border-left: 4px solid #ec407a;
+        }
+
+        section h2 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: #d81b60;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+        }
+
+        section p, section address {
+            font-size: 1rem;
+            color: #2c2c2c;
+            line-height: 1.4;
+            font-style: normal;
+        }
+
+        .hobbies-list {
+            list-style: none;
+            margin-top: 6px;
+        }
+
+        .hobbies-list li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .hobbies-list li::before {
+            content: "🌸";
+            position: absolute;
+            left: 0;
+            font-size: 0.85rem;
+        }
+
+        /* FOOTER SEMANTIC */
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #880e4f;
+            background-color: #f8bbd0;
+            padding: 12px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- ELEMEN SEMANTIC 1: HEADER -->
+        <header>
+            <h1>Website Profil Pribadi</h1>
+            <p>Selamat Datang di Halaman Resmi Hanisa Nur Rohma</p>
+        </header>
+
+        <!-- ELEMEN SEMANTIC 2: NAV -->
+        <nav>
+            <ul>
+                <li><a href="#biodata">Biodata</a></li>
+                <li><a href="#cita-cita">Cita-Cita</a></li>
+                <li><a href="#hobi">Hobi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="index.html">homee</a></li>
+            </ul>
+        </nav>
+
+        <!-- ELEMEN SEMANTIC 3: MAIN -->
+        <main>
+            <!-- ELEMEN SEMANTIC 4: FIGURE (Untuk Gambar & Keterangan Foto) -->
+            <figure>
+                <!-- Ganti foto.jpg dengan nama file fotomu -->
+                <img src="img/Screenshot 2026-07-16 230259.png" alt="Foto Hanisa Nur Rohma">
+                <figcaption>Siswa SMK PSKD</figcaption>
+            </figure>
+
+            <div class="content-area">
+                <!-- ELEMEN SEMANTIC 5: SECTION (Biodata) -->
+                <section id="biodata">
+                    <h2>Biodata Diri</h2>
+                    <p><strong>Nama Lengkap:</strong> <span style="color: #ad1457; font-weight: bold;">Hanisa Nur Rohma</span></p>
+                    <p><strong>Umur:</strong> 17 Tahun</p>
+                    <p><strong>Pendidikan:</strong> SMK PSKD</p>
+                    <address>
+                        <strong>Alamat:</strong> Jl. Muara Baru RT 16 / RW 17
+                    </address>
+                </section>
+
+                <!-- SECTION Cita-Cita -->
+                <section id="cita-cita">
+                    <h2>Cita - Cita</h2>
+                    <p>Dokter di rumah sakit ternama <i>(asal jangan jadi pasien, pokoknya dokter! 🩺)</i></p>
+                </section>
+
+                <!-- SECTION Hobi -->
+                <section id="hobi">
+                    <h2>Hobi & Kebiasaan</h2>
+                    <ul class="hobbies-list">
+                        <li>Shopping 🛍️</li>
+                        <li>Check out keranjang Shopee 🛒</li>
+                        <li>Makan makanan yang enak 🍕</li>
+                        <li>Rebahan 🛌</li>
+                        <li>Terkadang nongkrong ☕</li>
+                        <li>Bikin cowoknya marah-marah 🤭</li>
+                    </ul>
+                </section>
+
+                <!-- SECTION Kontak -->
+                <section id="kontak">
+                    <h2>Kontak</h2>
+                    <p style="font-weight: 700; color: #d81b60;">
+                        0888 kapan-kapan kapan kita jadian 😉
+                    </p>
+                </section>
+            </div>
+        </main>
+
+        <!-- ELEMEN SEMANTIC 6: FOOTER -->
+        <footer>
+            <p>&copy; 2026 Hanisa Nur Rohma. Tugas HTML Semantic - SMK PSKD.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

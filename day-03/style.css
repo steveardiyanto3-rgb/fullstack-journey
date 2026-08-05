@@ -1,0 +1,93 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar1{
+    background : linear-gradient(90deg, #89f7fe 0%, #66a6ff 100%);
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 50px 0px 50px;
+    padding: 20px 0px 10px 10px;
+}
+
+.navbar-flex{
+    display: flex;
+    justify-content: end;
+    gap: 1.5rem;
+    padding-right: 30px;
+    padding-top:30px;
+    padding-bottom: 30px;
+    list-style-type: none;
+    text-decoration: none ;
+    
+}
+
+h1{
+    padding: 20px 10px 40px 20px;
+}
+
+a{
+    text-decoration: none;
+    color: #333333;
+}
+
+.content-main{
+    margin-top: 20px;
+}
+
+.main-content{
+    background: linear-gradient(90deg, #89f7fe 0%, #66a6ff 100%);
+    margin: 30px 50px 0px 50px;
+    padding: 20px 0px 10px 10px;
+    border-bottom: 20px;
+   justify-content: center;
+   
+}
+
+.content-hero{
+   border-bottom: 3px solid;
+  justify-content: center;
+  padding:20px 20px 20px 20px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.alamat{
+    background-color: antiquewhite;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.email{
+    background-color: antiquewhite;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+.Kontak-hp{
+    background-color: antiquewhite;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.contact-info{
+    background-color: #89f7fe;
+    height: 100px;
+    margin: 30px 50px 0px 50px;
+    padding-top: 15px;
+
+}
+
+.pict-team{
+    display: flex;
+    justify-content: center;
+}
+
+
+
