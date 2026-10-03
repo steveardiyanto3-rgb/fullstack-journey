@@ -12,4 +12,4 @@ day-02/
                     
 Cara Menjalankan
 
-ini bertujuan customer untun mendaftar botcamp melalui clik pendaftaran botcamp pada  navbar dan mengisi form yang disediakan 
+ini bertujuan customer untun mendaftar botcamp melalui clik pendaftaran botcamp pada  navbar dan mengisi form yang disediakan   ff
